@@ -1,0 +1,14 @@
+#Folder
+**/node_modules/
+.vscode/
+
+# Dev
+/test/snapshots/
+.env
+
+# Compiled
+/typings
+/lib
+*.tgz
+*.tsbuildinfo
+pnpm-lock.yaml
