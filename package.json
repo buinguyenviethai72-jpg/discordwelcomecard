@@ -25,7 +25,7 @@
   "license": "MIT",
   "dependencies": {
     "@discord-card/core": "^4.0.0",
-    "canvas": "^3.0.0"
+    "canvas": "^3.2.3"
   },
   "peerDependencies": {
     "discord.js": "^13.17.1"
